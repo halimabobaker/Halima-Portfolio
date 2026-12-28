@@ -1,0 +1,8 @@
+.DS_Store
+
+# Local tooling output
+.taste-skill/
+.claude/
+
+# Personal notes, not part of the site
+دليل-الرفع-على-GitHub.pdf
