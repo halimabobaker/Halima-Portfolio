@@ -344,3 +344,62 @@ svg { width: 100%; height: 100%; }
   color: var(--text-faint); font-weight: 500; margin-bottom: .9rem;
 }
 
+/* ---------- Two-column section layout ---------- */
+.two-col { display: grid; grid-template-columns: 1.05fr .95fr; gap: 3rem; align-items: start; }
+
+/* ---------- Certifications ---------- */
+.certs__title {
+  font-size: .8rem; text-transform: uppercase; letter-spacing: .12em;
+  color: var(--text-faint); font-weight: 500; margin-bottom: 1rem;
+}
+.cert-list li {
+  display: grid; gap: .1rem;
+  padding-block: .8rem;
+  border-top: 1px solid var(--border);
+  position: relative;
+  padding-inline-start: 1.6rem;
+}
+.cert-list li::before {
+  content: ''; position: absolute;
+  inset-block-start: 1.25rem; inset-inline-start: 0;
+  width: 12px; height: 7px;
+  border-inline-start: 2px solid var(--accent);
+  border-block-end: 2px solid var(--accent);
+  transform: rotate(-45deg);
+}
+[dir="rtl"] .cert-list li::before { transform: rotate(-45deg) scaleX(-1); }
+.cert-list span { font-size: .95rem; }
+.cert-list em { font-style: normal; font-size: .82rem; color: var(--text-faint); }
+
+/* ---------- Community activities ---------- */
+.activities { display: grid; gap: 1rem; }
+.activities li {
+  background: var(--surface); border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: var(--radius); padding: 1.2rem 1.4rem;
+  transition: transform .25s var(--ease), border-color .25s;
+}
+.activities li:hover { transform: translateY(-3px); }
+.activities h3 { font-size: 1.02rem; margin-bottom: .3rem; }
+.link-out { color: var(--accent); border-bottom: 1px solid transparent; transition: border-color .2s; }
+.link-out:hover { border-bottom-color: currentColor; }
+.activities p { margin: 0; font-size: .92rem; }
+
+/* ---------- Award card ---------- */
+.award {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 2rem 1.6rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+.award__icon { width: 46px; height: 46px; margin: 0 auto .9rem; color: var(--accent); }
+.award h3 {
+  font-size: 1.25rem; margin-bottom: .4rem;
+  color: var(--accent);
+}
+.award p { margin: 0; font-size: .92rem; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .two-col { grid-template-columns: 1fr; gap: 2.5rem; }
+}
