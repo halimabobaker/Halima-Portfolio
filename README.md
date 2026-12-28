@@ -1,71 +1,80 @@
 # Halima Zargoun — Portfolio
 
-موقع بورتفوليو شخصي ثنائي اللغة (عربي / إنجليزي) لمطوّرة تطبيقات موبايل.
-مبني بـ HTML و CSS و JavaScript فقط — بدون مكتبات، بدون تنصيب، بدون build.
+A bilingual (Arabic / English) portfolio site for a mobile developer, built with
+plain HTML, CSS and JavaScript — no libraries, no install step, no build.
 
-المحتوى كامل مأخوذ من السيرة الذاتية.
+**Live:** https://halimabobaker.github.io/Halima-Portfolio/
 
-## الملفات
+## Files
 
-| الملف | المحتوى |
+| File | Contents |
 |---|---|
-| `index.html` | كل محتوى الموقع (النصوص بالعربي والإنجليزي مع بعض) |
-| `styles.css` | التصميم، دعم RTL، الاستجابة للجوال |
-| `script.js` | تبديل اللغة، القائمة، الحركات، العدّادات |
+| `index.html` | The whole page, with every string in both languages |
+| `styles.css` | Design tokens, layout, RTL support, responsive rules |
+| `script.js` | Language toggle, mobile menu, scroll reveal, counters |
 
-## الأقسام
+## Sections
 
-نبذة · المشاريع · المهارات · الخبرة · التعليم والشهادات · النشاط المجتمعي والجوائز · تواصل
+About · Projects · Skills · Experience · Education & certifications ·
+Community & awards · Contact
 
-## التشغيل محلياً
+## Running it locally
 
 ```bash
 python3 -m http.server 8000
 ```
 
-ثم افتحي `http://localhost:8000`.
+Then open `http://localhost:8000`. Opening `index.html` straight from disk works
+too; the page only falls back to not remembering the language between visits.
 
-## كيف تعدّلي المحتوى
+## Editing the content
 
-كل نص قابل للترجمة عنده خاصيتين في `index.html`:
+Every translatable string carries two attributes:
 
 ```html
 <h3 data-en="Mobile Team Leader" data-ar="قائدة فريق الموبايل">Mobile Team Leader</h3>
 ```
 
-- `data-en` = النص الإنجليزي
-- `data-ar` = النص العربي
-- النص اللي بين الوسمين = ما يظهر قبل تحميل الجافاسكربت (خليه نفس الإنجليزي)
+- `data-en` — the English text
+- `data-ar` — the Arabic text
+- The text between the tags is what shows before JavaScript runs; keep it the
+  same as the English.
 
-عدّلي الثلاثة مع بعض.
+Change all three together. The toggle in the header swaps every string, flips
+the text direction, switches the font and updates the document title.
 
-## الألوان
+## Colours
 
-اللوحة مأخوذة من [coolors.co](https://coolors.co/palette/fae8eb-f6caca-e4c2c6-cd9fcc-0a014f):
+The palette comes from [coolors.co](https://coolors.co/palette/fae8eb-f6caca-e4c2c6-cd9fcc-0a014f):
 
 `#fae8eb` · `#f6caca` · `#e4c2c6` · `#cd9fcc` · `#0a014f`
 
-الموقع بوضع نهاري واحد فقط.
-
-| اللون | وين مستخدم |
+| Colour | Where it is used |
 |---|---|
-| `#0a014f` نيلي غامق | لون النص · نهاية التدرج في الزر الأساسي |
-| `#cd9fcc` أوركيد | اللون الأساسي — مغمّق لـ `#7d4a7c` عشان يبان على الأبيض |
-| `#fae8eb` وردي شاحب | خلفية الأقسام المتبادلة |
-| `#e4c2c6` وردي ترابي | أيقونات المشاريع ونقاط الخط الزمني — مغمّق لـ `#96575f` |
-| `#f6caca` وردي فاتح | تواريخ الخبرة وسطر «متاحة لفرص جديدة» — مغمّق لـ `#a04d4d` |
+| `#0a014f` deep indigo | Body text, and the end of the primary button gradient |
+| `#cd9fcc` orchid | The lead colour — deepened to `#7d4a7c` to hold up on white |
+| `#fae8eb` pale pink | Background of the alternating sections |
+| `#e4c2c6` dusty pink | Project icon and timeline markers — deepened to `#96575f` |
+| `#f6caca` light pink | Dates and the availability line — deepened to `#a04d4d` |
 
-كل الألوان معرّفة كمتغيرات في بلوك `:root` في أول `styles.css`.
-غيّري المتغيّر ويتغيّر الموقع كامل:
+Everything is defined as custom properties in the `:root` block at the top of
+`styles.css`, so changing one value changes the whole page:
 
 ```css
---accent:    #7d4a7c;   /* اللون الأساسي */
---accent-2:  #0a014f;   /* الثانوي للتدرجات */
---accent-3:  #96575f;   /* الأيقونات ونقاط الخط الزمني */
---accent-4:  #a04d4d;   /* تفاصيل المونوسبيس */
---on-accent: #ffffff;   /* لون النص فوق الأزرار الملوّنة */
+--accent:    #7d4a7c;   /* lead colour */
+--accent-2:  #0a014f;   /* gradient partner */
+--accent-3:  #96575f;   /* icons and timeline markers */
+--accent-4:  #a04d4d;   /* monospace details */
+--on-accent: #ffffff;   /* text sitting on the accent gradient */
 ```
 
-الورديات الأصلية فاتحة وما تبانش على خلفية بيضاء، فمغمّقة في الموقع.
-لو غيّرتي `--accent` تأكدي من شيئين: إنه يعطي تباين 4.5 على الأقل فوق الأبيض،
-وإن `--on-accent` يظل مقروء فوقه — الأكسنت فاتح ← النص غامق، والعكس.
+The original pinks are too light to read on white, which is why the site uses
+deepened versions. If you change `--accent`, check two things: that it clears a
+4.5 contrast ratio against white, and that `--on-accent` stays readable on top
+of it — light accent takes dark text, and the other way round.
+
+## Accessibility
+
+- Every text and background pair meets WCAG AA.
+- The layout holds from 320px up, and at larger browser font sizes.
+- Motion is disabled under `prefers-reduced-motion`.
