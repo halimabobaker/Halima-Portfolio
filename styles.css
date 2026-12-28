@@ -265,6 +265,9 @@ svg { width: 100%; height: 100%; }
 .project--featured h3 { font-size: 1.4rem; margin-bottom: .45rem; }
 .project--featured .tags { margin-top: 1.1rem; }
 .project__meta { font-size: .85rem; color: var(--text-faint); margin: 0; }
+.project__stores { display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: 1.2rem; }
+.project__stores a { display: inline-flex; align-items: center; gap: .45rem; font-size: .9rem; font-weight: 500; }
+.project__stores svg { width: 15px; height: 15px; flex: none; }
 .project__body p { margin-bottom: .9rem; }
 .project__body p:last-child { margin-bottom: 0; }
 .project .tags { margin-top: .6rem; }
