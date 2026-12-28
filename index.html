@@ -24,6 +24,7 @@
 
     <nav class="nav__links" id="navLinks">
       <a href="#about"      data-en="About"      data-ar="نبذة">About</a>
+      <a href="#projects"   data-en="Projects"   data-ar="المشاريع">Projects</a>
       <a href="#skills"     data-en="Skills"     data-ar="المهارات">Skills</a>
       <a href="#experience" data-en="Experience" data-ar="الخبرة">Experience</a>
       <a href="#education"  data-en="Education"  data-ar="التعليم">Education</a>
@@ -60,6 +61,7 @@
     </p>
 
     <div class="hero__cta reveal">
+      <a href="#projects" class="btn btn--primary" data-en="View my work" data-ar="شوف أعمالي">View my work</a>
       <a href="#contact"  class="btn btn--ghost"  data-en="Get in touch"  data-ar="تواصل معي">Get in touch</a>
     </div>
 
@@ -117,6 +119,38 @@
   </div>
 </section>
 
+<!-- ==================== PROJECTS ==================== -->
+<section class="section section--alt" id="projects">
+  <div class="container">
+    <div class="section__head reveal">
+      <h2 data-en="Selected projects" data-ar="مشاريع مختارة">Selected projects</h2>
+    </div>
+
+    <div class="projects">
+
+      <article class="project project--featured reveal">
+        <div class="project__lead">
+          <svg class="project__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18.5h2"/></svg>
+          <h3 data-en="Baladeyti — Municipality Services" data-ar="بلديتي — خدمات البلدية">Baladeyti — Municipality Services</h3>
+          <p class="project__meta" data-en="Flutter · Android &amp; iOS · shipped at LAMAH" data-ar="Flutter · أندرويد و iOS · منشور مع LAMAH">Flutter · Android &amp; iOS · shipped at LAMAH</p>
+          <ul class="tags tags--sm"><li>Flutter</li><li>Bloc</li><li>Clean Architecture</li><li>Retrofit</li><li>Drift</li><li>Firebase</li><li>Maps</li></ul>
+        </div>
+
+        <div class="project__body">
+          <p data-en="A citizen app for a Libyan municipality, on Android and iOS. Residents browse and request municipal services, report problems in the city with photos and a location, find facilities on a map, and follow news, activities and emergency contacts."
+             data-ar="تطبيق للمواطن في بلدية ليبية، على أندرويد و iOS. يتصفّح الأهالي الخدمات البلدية ويطلبوها، ويبلّغوا عن مشاكل في المدينة بالصور والموقع، ويلقوا المرافق على الخريطة، ويتابعوا الأخبار والأنشطة وأرقام الطوارئ.">
+            A citizen app for a Libyan municipality, on Android and iOS.
+          </p>
+          <p data-en="Arabic interface throughout. Content is cached in a local database so the app keeps working without a connection, and news reaches people through push notifications. Built on clean architecture with each area of the app as its own feature module."
+             data-ar="واجهة عربية بالكامل. المحتوى مخزّن في قاعدة بيانات محلية فيشتغل التطبيق بدون إنترنت، والأخبار توصل عبر الإشعارات الفورية. مبني على معمارية نظيفة، كل قسم في التطبيق وحدة مستقلة.">
+            Arabic interface throughout, with offline caching and push notifications.
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
 
 <!-- ==================== SKILLS ==================== -->
 <section class="section" id="skills">

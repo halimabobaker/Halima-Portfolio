@@ -238,6 +238,37 @@ svg { width: 100%; height: 100%; }
 }
 .tags--sm li { background: transparent; border: 1px solid var(--border); color: var(--text-faint); font-size: .74rem; }
 
+/* ---------- Projects ---------- */
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 1.25rem; }
+.project {
+  display: flex; flex-direction: column;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.7rem;
+  transition: transform .25s var(--ease), border-color .25s, box-shadow .25s;
+}
+.project:hover { transform: translateY(-5px); border-color: var(--accent); box-shadow: var(--shadow); }
+.project__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.2rem; }
+.project__icon { width: 34px; height: 34px; color: var(--accent-3); }
+.project__links { display: flex; gap: .5rem; }
+.project__links a { width: 20px; height: 20px; color: var(--text-faint); transition: color .2s, transform .2s; }
+.project__links a:hover { color: var(--accent); transform: translateY(-2px); }
+.project h3 { font-size: 1.15rem; margin-bottom: .7rem; }
+.project p { font-size: .94rem; flex: 1; }
+
+/* A single project fills the row, so it reads as one wide block rather than a stranded card. */
+.project--featured {
+  display: grid; grid-template-columns: 1fr 1.4fr; gap: 2.5rem;
+  align-items: start; padding: 2.2rem;
+}
+.project--featured:hover { transform: none; }
+.project--featured .project__icon { margin-bottom: 1.1rem; }
+.project--featured h3 { font-size: 1.4rem; margin-bottom: .45rem; }
+.project--featured .tags { margin-top: 1.1rem; }
+.project__meta { font-size: .85rem; color: var(--text-faint); margin: 0; }
+.project__body p { margin-bottom: .9rem; }
+.project__body p:last-child { margin-bottom: 0; }
+.project .tags { margin-top: .6rem; }
+
 /* ---------- Timeline ---------- */
 .timeline { position: relative; padding-inline-start: 32px; }
 .timeline::before {
