@@ -1,5 +1,5 @@
 /* ============================================================
-   Halima — Portfolio stylesheet
+   Halima: Portfolio stylesheet
    Sections: tokens · base · layout · nav · hero · sections
              · skills · projects · timeline · contact · footer
              · RTL · responsive
@@ -7,7 +7,7 @@
 
 /* ---------- Design tokens ----------
    Palette: fae8eb · f6caca · e4c2c6 · cd9fcc · 0a014f
-   (coolors.co) — pale pink, light pink, dusty pink, orchid, deep indigo.
+   (coolors.co): pale pink, light pink, dusty pink, orchid, deep indigo.
    #0a014f carries the text; the pinks carry the surfaces. The orchid,
    dusty pink and light pink are deepened so they hold up on white. */
 :root {
@@ -21,8 +21,8 @@
   --text-faint:    #625a83;
   --accent:        #7d4a7c;   /* deepened orchid */
   --accent-2:      #0a014f;   /* deep indigo */
-  --accent-3:      #96575f;   /* deepened dusty pink — icons */
-  --accent-4:      #a04d4d;   /* deepened light pink — monospace details */
+  --accent-3:      #96575f;   /* deepened dusty pink: icons */
+  --accent-4:      #a04d4d;   /* deepened light pink: monospace details */
   --accent-soft:   rgba(125, 74, 124, .11);
   --on-accent:     #ffffff;
   --ok:            #7d4a7c;

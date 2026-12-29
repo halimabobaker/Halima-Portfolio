@@ -1,7 +1,7 @@
-# Halima Zargoun — Portfolio
+# Halima Zargoun: Portfolio
 
 A bilingual (Arabic / English) portfolio site for a mobile developer, built with
-plain HTML, CSS and JavaScript — no libraries, no install step, no build.
+plain HTML, CSS and JavaScript, with no libraries, no install step, no build.
 
 **Live:** https://halimabobaker.github.io/Halima-Portfolio/
 
@@ -35,8 +35,8 @@ Every translatable string carries two attributes:
 <h3 data-en="Mobile Team Leader" data-ar="قائدة فريق الموبايل">Mobile Team Leader</h3>
 ```
 
-- `data-en` — the English text
-- `data-ar` — the Arabic text
+- `data-en`: the English text
+- `data-ar`: the Arabic text
 - The text between the tags is what shows before JavaScript runs; keep it the
   same as the English.
 
@@ -52,10 +52,10 @@ The palette comes from [coolors.co](https://coolors.co/palette/fae8eb-f6caca-e4c
 | Colour | Where it is used |
 |---|---|
 | `#0a014f` deep indigo | Body text, and the end of the primary button gradient |
-| `#cd9fcc` orchid | The lead colour — deepened to `#7d4a7c` to hold up on white |
+| `#cd9fcc` orchid | The lead colour, deepened to `#7d4a7c` to hold up on white |
 | `#fae8eb` pale pink | Background of the alternating sections |
-| `#e4c2c6` dusty pink | Project icon and timeline markers — deepened to `#96575f` |
-| `#f6caca` light pink | Dates and the availability line — deepened to `#a04d4d` |
+| `#e4c2c6` dusty pink | Project icon and timeline markers, deepened to `#96575f` |
+| `#f6caca` light pink | Dates and the availability line, deepened to `#a04d4d` |
 
 Everything is defined as custom properties in the `:root` block at the top of
 `styles.css`, so changing one value changes the whole page:
@@ -71,7 +71,7 @@ Everything is defined as custom properties in the `:root` block at the top of
 The original pinks are too light to read on white, which is why the site uses
 deepened versions. If you change `--accent`, check two things: that it clears a
 4.5 contrast ratio against white, and that `--on-accent` stays readable on top
-of it — light accent takes dark text, and the other way round.
+of it: light accent takes dark text, and the other way round.
 
 ## Accessibility
 

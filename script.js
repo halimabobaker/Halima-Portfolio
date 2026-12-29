@@ -1,5 +1,5 @@
 /* ============================================================
-   Halima — Portfolio behaviour
+   Halima: Portfolio behaviour
    1. Language (EN / AR + RTL)   2. Nav (scroll state, active link, menu)
    3. Scroll reveal              4. Stat counters
    ============================================================ */
@@ -7,7 +7,7 @@
 /* ---------- Preference storage ----------
    Some browsers block localStorage when the page is opened directly
    from disk (file://) or in private mode. Keep those failures quiet
-   so the rest of the page still works — the site just won't remember
+   so the rest of the page still works; the site just won't remember
    the language between visits. */
 const store = {
   get(key) {
@@ -20,8 +20,8 @@ const store = {
 
 /* ---------- 1. Language ---------- */
 const STRINGS = {
-  en: { title: 'Halima Zargoun — Mobile Developer', toggle: 'ع', dir: 'ltr' },
-  ar: { title: 'حليمة زرقون — مطوّرة تطبيقات موبايل', toggle: 'EN', dir: 'rtl' }
+  en: { title: 'Halima Zargoun | Mobile Developer', toggle: 'ع', dir: 'ltr' },
+  ar: { title: 'حليمة زرقون | مطوّرة تطبيقات موبايل', toggle: 'EN', dir: 'rtl' }
 };
 
 const langToggle = document.getElementById('langToggle');
